@@ -207,7 +207,7 @@ importers:
         version: 1.30.0
       yargs:
         specifier: ^18.2.0
-        version: 18.2.0
+        version: 18.2.1
     devDependencies:
       '@shbernal/anki-apkg-export':
         specifier: ^6.2.1
@@ -235,10 +235,10 @@ importers:
         version: 6.2.1
       marked:
         specifier: ^18.2.0
-        version: 18.2.0
+        version: 18.4.1
       marked-highlight:
         specifier: ^2.2.4
-        version: 2.2.4(marked@18.2.0)
+        version: 2.2.4(marked@18.4.1)
       turndown:
         specifier: ^7.2.5
         version: 7.2.5
@@ -1261,8 +1261,8 @@ packages:
     peerDependencies:
       marked: '>=4 <19'
 
-  marked@18.2.0:
-    resolution: {integrity: sha512-KaeL+tAbtvI930q7HE2PN5lYXYdT8EiSmxHlN6F3rsfb57wd5mp5W5TLazpdj4inTQBJdgjYwbs40W/0VUGU+Q==}
+  marked@18.4.1:
+    resolution: {integrity: sha512-t0LCLuEv9HH38OZDnLhwUQZ/bwCeg0tK8eY3ssZHKEtiYW0nS5CKWqwETSt/pP6OC46Zwa26S1m5bwbjKTJgPA==}
     engines: {node: '>= 20'}
     hasBin: true
 
@@ -1523,8 +1523,8 @@ packages:
     resolution: {integrity: sha512-rwu/ClNdSMpkSrUb+d6BRsSkLUq1fmfsY6TOpYzTwvwkg1/NRG85KBy3kq++A8LKQwX6lsu+aWad+2khvuXrqw==}
     engines: {node: ^20.19.0 || ^22.12.0 || >=23}
 
-  yargs@18.2.0:
-    resolution: {integrity: sha512-9OpKOLeaoNFecEp7P6iYbzze/5CqWoH7N3SMs/6y1XF4nMvFMspEGZzJ6uFi9MmQwXhyzqYoSEKO3tvA3Z/o2w==}
+  yargs@18.2.1:
+    resolution: {integrity: sha512-0jkW1G4tKoGBS83KX29iv8yjnnfWi2mpl/llURSvX+ldzzowcb7yfhGNWtoInymcYjRSqh1n/ZfcuJZoc/fZfQ==}
     engines: {node: ^20.19.0 || ^22.12.0 || >=23}
 
 snapshots:
@@ -2139,11 +2139,11 @@ snapshots:
       '@babel/types': 7.29.8
       source-map-js: 1.2.2
 
-  marked-highlight@2.2.4(marked@18.2.0):
+  marked-highlight@2.2.4(marked@18.4.1):
     dependencies:
-      marked: 18.2.0
+      marked: 18.4.1
 
-  marked@18.2.0: {}
+  marked@18.4.1: {}
 
   merge2@1.4.1: {}
 
@@ -2387,7 +2387,7 @@ snapshots:
 
   yargs-parser@22.0.0: {}
 
-  yargs@18.2.0:
+  yargs@18.2.1:
     dependencies:
       cliui: 9.0.1
       escalade: 3.2.0
